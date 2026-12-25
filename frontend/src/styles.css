@@ -1,0 +1,212 @@
+:root {
+  --bg: #0b1620;
+  --card: #142b30;
+  --card2: #10242a;
+  --line: #204047;
+  --mint: #4fd1a5;
+  --gold: #e6c98a;
+  --txt: #e8f2f0;
+  --sub: #8fa8a5;
+  --dim: #6b8582;
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; padding: 0; background: #050b0f; color: var(--txt);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 14px; }
+.app { max-width: 420px; margin: 0 auto; min-height: 100vh; background: var(--bg); position: relative; padding-bottom: 70px; }
+.pages { padding: 0 0 20px; }
+.hd { display: flex; align-items: center; justify-content: space-between; padding: 16px 18px 6px; }
+.logo { display: flex; align-items: center; gap: 9px; }
+.logo .gem { width: 26px; height: 26px; border-radius: 8px; background: conic-gradient(from 40deg, #7b5cd6, #4fd1a5, #e6c98a, #7b5cd6); }
+.logo b { font-size: 17px; letter-spacing: 1px; }
+.logo small { display: block; font-size: 8px; color: var(--sub); letter-spacing: 2px; margin-top: -2px; }
+.pill { border: 1px solid var(--line); background: var(--card2); border-radius: 20px; padding: 6px 11px; font-size: 11px; color: var(--mint); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; margin: 12px 16px; padding: 16px; }
+.btn { display: flex; align-items: center; justify-content: center; width: calc(100% - 32px); margin: 10px 16px;
+  padding: 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--txt);
+  font-size: 15px; font-weight: 600; cursor: pointer; }
+.btn.primary { background: var(--mint); color: #06231c; border-color: var(--mint); }
+.btn:active { opacity: .7; }
+.btn:disabled { opacity: .5; cursor: default; }
+.lbl { font-size: 11px; color: var(--sub); margin-bottom: 4px; }
+.muted { color: var(--sub); }
+.gold { color: var(--gold); } .mint { color: var(--mint); }
+.sec { color: var(--sub); font-size: 12px; margin: 18px 20px 4px; }
+.row { display: flex; align-items: center; justify-content: space-between; padding: 13px 0; border-bottom: 1px solid var(--line); }
+.row:last-child { border-bottom: none; }
+.row .v { color: var(--sub); font-size: 13px; }
+.kv { display: flex; justify-content: space-between; text-align: center; padding: 12px 0; }
+.kv div { flex: 1; border-right: 1px solid var(--line); }
+.kv div:last-child { border: none; }
+.kv b { display: block; font-size: 16px; margin-top: 5px; }
+.connect { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; text-align: center; }
+.compass { width: 140px; height: 140px; border-radius: 50%; border: 2px solid var(--line); margin-bottom: 20px;
+  background: radial-gradient(circle at 50% 50%, #1c3a3f, #0e2026); display: flex; align-items: center; justify-content: center; }
+.connect h1 { font-size: 24px; line-height: 1.4; margin: 0 0 10px; }
+.connect p { color: var(--sub); font-size: 13px; margin: 0 0 20px; }
+.info { font-size: 11px; color: var(--sub); line-height: 1.7; margin: 12px 20px; }
+.tabbar { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 420px;
+  display: flex; background: #0d1e24; border-top: 1px solid var(--line); z-index: 9; }
+.tabbar button { flex: 1; text-align: center; padding: 10px 0 12px; color: var(--dim); font-size: 11px; background: none; border: none; cursor: pointer; }
+.tabbar button.on { color: var(--mint); }
+.tabbar svg { width: 23px; height: 23px; display: block; margin: 0 auto 3px; }
+.toast { position: fixed; bottom: 88px; left: 50%; transform: translateX(-50%); background: #1c3a3f; border: 1px solid var(--line);
+  color: var(--txt); padding: 10px 18px; border-radius: 10px; font-size: 13px; z-index: 50; max-width: 88%; text-align: center; }
+.langbtn { border: 1px solid var(--line); background: var(--card2); color: var(--mint); border-radius: 8px; padding: 5px 10px; font-size: 12px; cursor: pointer; }
+
+/* ===== 第三阶段：邀请与二二社区树 ===== */
+.invite-banner { background: #1c3a3f; border: 1px solid var(--mint); color: var(--mint); font-size: 12px;
+  line-height: 1.6; padding: 10px 14px; border-radius: 10px; margin-bottom: 16px; max-width: 340px; }
+.sec2 { color: var(--sub); font-size: 12px; margin: 18px 20px 8px; font-weight: 600; }
+.mnode { background: var(--card2); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 10px; overflow: hidden; }
+.mnode-head { padding: 12px 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.mnode-head > div:first-child { display: flex; align-items: center; gap: 8px; }
+.mnode-head b { font-size: 14px; color: var(--txt); }
+.mnode-pos { font-size: 10px; color: var(--mint); border: 1px solid var(--line); border-radius: 8px; padding: 2px 6px; }
+.mnode-wallet { font-size: 12px; color: var(--gold); }
+.mnode-time { font-size: 10px; color: var(--dim); }
+.mnode-more { font-size: 11px; color: var(--mint); margin-left: auto; }
+.mnode-kids { border-left: 2px solid var(--line); margin: 0 14px 10px 20px; padding-left: 12px; }
+.mnode-kids .mnode { margin-bottom: 8px; }
+.direct-member { width: 100%; color: var(--txt); text-align: left; cursor: pointer; }
+.admin-result { max-height: 360px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; color: var(--sub); font-size: 10px; }
+.card input { width: 100%; box-sizing: border-box; margin: 8px 0; padding: 12px; border: 1px solid var(--line); border-radius: 9px; background: var(--card2); color: var(--txt); }
+
+/* 共聚星图：等级印记由一枚核心星逐步汇聚成七星联盟 */
+.identity-hero { min-height: 122px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.level-title { font-size: 30px; font-weight: 650; margin: 3px 0 5px; }
+.identity-caption { color: var(--sub); font-size: 11px; letter-spacing: 2px; }
+.constellation-mark { --mark-color: #66d8bc; width: 108px; height: 108px; flex: 0 0 auto; position: relative; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; color: var(--mark-color); background: radial-gradient(circle, color-mix(in srgb, var(--mark-color) 18%, transparent), transparent 66%); }
+.constellation-mark::before, .constellation-mark::after { content: ''; position: absolute; inset: 10%; border: 1px solid color-mix(in srgb, var(--mark-color) 40%, transparent); border-radius: 50%; }
+.constellation-mark::after { inset: 19%; border-style: dashed; opacity: .52; }
+.mark-orbit { position: absolute; inset: 4%; border: 1px solid color-mix(in srgb, var(--mark-color) 34%, transparent); border-radius: 50%; transform: rotate(-24deg) scaleY(.42); }
+.orbit-two { transform: rotate(58deg) scaleY(.42); }
+.mark-star { --angle: calc(var(--star-index) * 360deg / var(--star-count)); position: absolute; left: calc(50% + cos(var(--angle)) * 28px); top: calc(50% + sin(var(--angle)) * 28px); transform: translate(-50%, -50%); font-size: 20px; line-height: 1; text-shadow: 0 0 13px color-mix(in srgb, var(--mark-color) 65%, transparent); }
+.mark-star:first-of-type { font-size: 26px; }
+.mark-core { position: absolute; width: 11px; height: 11px; transform: rotate(45deg); background: var(--mark-color); box-shadow: 0 0 19px color-mix(in srgb, var(--mark-color) 75%, transparent); }
+.constellation-mark.compact { width: 48px; height: 48px; }
+.constellation-mark.compact::before { inset: 8%; }
+.constellation-mark.compact::after { inset: 18%; }
+.compact .mark-star { left: calc(50% + cos(var(--angle)) * 12px); top: calc(50% + sin(var(--angle)) * 12px); font-size: 9px; }
+.compact .mark-star:first-of-type { font-size: 11px; }
+.compact .mark-core { width: 5px; height: 5px; }
+.level-intro { margin: 12px 16px 18px; padding: 20px 18px 16px; overflow: hidden; position: relative; border: 1px solid #31535a; border-radius: 20px; background: radial-gradient(ellipse at 82% 24%, #21474b 0, #142e35 30%, #10242b 75%); }
+.intro-art { position: absolute; right: 17px; top: 24px; opacity: .9; }
+.intro-art .constellation-mark { width: 100px; height: 100px; }
+.eyebrow { color: var(--mint); font-size: 9px; letter-spacing: 3px; }
+.level-intro h2 { position: relative; max-width: 235px; margin: 11px 0 8px; color: #edf7f4; font-size: 21px; line-height: 1.38; }
+.level-intro p { position: relative; max-width: 245px; margin: 0; color: #9fb8b5; font-size: 11px; line-height: 1.75; }
+.progress-track { position: relative; display: flex; gap: 5px; margin-top: 22px; }
+.progress-track span { height: 3px; flex: 1; border-radius: 3px; background: #2b4148; }
+.progress-track span.reached { background: var(--mint); box-shadow: 0 0 8px #4fd1a577; }
+.progress-caption { display: flex; justify-content: space-between; margin-top: 7px; color: #c3d4d0; font-size: 10px; }
+.progress-caption span { color: var(--dim); letter-spacing: 1px; }
+.level-card { --level-color: #66d8bc; margin: 9px 16px; padding: 14px; border: 1px solid #29454d; border-radius: 15px; background: linear-gradient(115deg, #122830, #10232a 72%); box-shadow: inset 3px 0 0 color-mix(in srgb, var(--level-color) 72%, transparent); }
+.level-card-reached { border-color: color-mix(in srgb, var(--level-color) 45%, #29454d); background: linear-gradient(115deg, color-mix(in srgb, var(--level-color) 10%, #122830), #10232a 78%); }
+.level-card-top { display: flex; align-items: center; gap: 10px; }
+.level-card-name { display: flex; flex-direction: column; gap: 3px; }
+.level-card-name b { color: var(--level-color); font-size: 17px; }
+.level-card-name span { color: var(--sub); font-size: 9px; }
+.level-price { margin-left: auto; color: var(--level-color); font-size: 18px; font-weight: 650; white-space: nowrap; }
+.level-price small { font-size: 10px; font-weight: 500; }
+.level-card-bottom { margin: 12px 0 0 58px; padding-top: 10px; border-top: 1px solid #254047; }
+.level-progress-copy { color: #a9c0bd; font-size: 10px; }
+.level-actions { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 9px; color: var(--dim); font-size: 10px; }
+.level-actions .langbtn { border-color: color-mix(in srgb, var(--level-color) 44%, #204047); color: var(--level-color); }
+.level-actions .langbtn:disabled { color: #637b79; }
+@media (max-width: 360px) { .level-intro { padding: 17px 14px 14px; } .intro-art { right: 7px; opacity: .62; } .level-intro h2 { max-width: 205px; font-size: 19px; } .level-card-bottom { margin-left: 0; } }
+
+/* Artists digital gallery theme */
+:root { --bg: #f2efe8; --card: #fffdf8; --card2: #f7f4ee; --line: #ded8ce; --mint: #a3443b; --gold: #9b503d; --txt: #211f1c; --sub: #6e6962; --dim: #999187; }
+html, body { background: #ded9d0; color: var(--txt); }
+.app { background: var(--bg); box-shadow: 0 0 60px #40372a12; }
+.logo .gem { border-radius: 50%; background: conic-gradient(from 30deg, #9e433c, #d29369, #e3c891, #6e7880, #9e433c); box-shadow: 0 0 0 3px #fffdf8, 0 0 0 4px #d8cfc2; }
+.logo small { letter-spacing: 1px; }
+.pill { background: #fffdf8; }
+.card { box-shadow: 0 5px 18px #342c2010; }
+.btn { box-shadow: 0 4px 12px #38291b0b; }
+.btn.primary { background: #a3443b; color: #fffaf4; border-color: #a3443b; }
+.tabbar { background: #fffdf8ed; border-top-color: #d9d2c7; box-shadow: 0 -6px 24px #392d1b0b; backdrop-filter: blur(16px); }
+.tabbar button { color: #999187; }
+.tabbar button.on { color: #a3443b; }
+.mnode { background: #fffdf8; }
+.mnode-pos { color: #a3443b; }
+.mnode-more { color: #a3443b; }
+.invite-banner { background: #f8eae3; border-color: #d7a18a; color: #934435; }
+.langbtn { background: #fffdf8; color: #963f37; border-color: #d7c8ba; }
+.constellation-mark { background: radial-gradient(circle, color-mix(in srgb, var(--mark-color) 16%, white), transparent 68%); }
+.crystal-art { width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 7px 10px color-mix(in srgb, var(--mark-color) 25%, transparent)); }
+.crystal-ring { fill: none; stroke: color-mix(in srgb, var(--mark-color) 36%, white); stroke-width: .8; }
+.ring-inner { stroke-dasharray: 1.5 3; opacity: .8; }
+.crystal-orbit { fill: none; stroke: color-mix(in srgb, var(--mark-color) 68%, white); stroke-width: 1; opacity: .7; }
+.crystal-star { fill: color-mix(in srgb, var(--mark-color) 72%, white); stroke: color-mix(in srgb, var(--mark-color) 82%, #382c29); stroke-width: .7; opacity: .9; }
+.crystal-star:nth-of-type(4n) { opacity: .57; }
+.crystal-core { fill: #fff8e8; stroke: var(--mark-color); stroke-width: 1.2; }
+.crystal-point { fill: var(--mark-color); }
+.crystal-number { position: absolute; bottom: 8%; left: 50%; transform: translateX(-50%); color: color-mix(in srgb, var(--mark-color) 75%, #29231f); font-size: 6px; letter-spacing: 1px; white-space: nowrap; }
+.level-intro { color: #f7f3ea; border-color: #533c39; background: radial-gradient(ellipse at 82% 28%, #7f4d46 0, #483637 30%, #262a2b 76%); box-shadow: 0 14px 35px #2d201a24; }
+.level-intro h2 { color: #fff9ef; font-size: 23px; letter-spacing: -.5px; }
+.level-intro p { color: #d5c9bc; }
+.eyebrow { color: #e1b994; }
+.progress-track span { background: #665b55; }
+.progress-track span.reached { background: #d79470; box-shadow: 0 0 8px #d7947066; }
+.progress-caption { color: #eee3d7; }
+.progress-caption span { color: #c6b6a9; }
+.level-card { position: relative; overflow: hidden; border-color: #d9d0c4; background: #fffdf8; box-shadow: 0 7px 20px #392d1a0c, inset 3px 0 0 var(--level-color); }
+.level-card::after { content: ''; position: absolute; width: 104px; height: 104px; right: -48px; top: -55px; border: 1px solid color-mix(in srgb, var(--level-color) 23%, transparent); border-radius: 50%; box-shadow: 0 0 0 10px color-mix(in srgb, var(--level-color) 4%, transparent), 0 0 0 22px color-mix(in srgb, var(--level-color) 3%, transparent); pointer-events: none; }
+.level-card-reached { border-color: color-mix(in srgb, var(--level-color) 48%, #d9d0c4); background: #fffefa; }
+.nft-art-panel { min-height: 178px; position: relative; display: flex; justify-content: center; align-items: center; margin: -4px -4px 13px; overflow: hidden; border: 1px solid #ded7cb; border-radius: 11px; background: radial-gradient(circle at 50% 48%, color-mix(in srgb, var(--level-color) 25%, #fffdf8), #f1eee8 60%, #e9e4da); }
+.nft-art-panel::before { content: ''; position: absolute; width: 130px; height: 130px; border: 1px solid color-mix(in srgb, var(--level-color) 28%, transparent); transform: rotate(45deg); }
+.nft-art-panel::after { content: ''; position: absolute; inset: 10px; border: 1px solid #ffffff8c; border-radius: 7px; pointer-events: none; }
+.nft-art-panel > .constellation-mark { width: 137px; height: 137px; z-index: 1; }
+.nft-edition, .nft-fragment { position: absolute; z-index: 2; color: color-mix(in srgb, var(--level-color) 75%, #342b28); font-size: 8px; letter-spacing: 1.7px; }
+.nft-edition { left: 12px; top: 12px; }
+.nft-fragment { right: 12px; bottom: 10px; font-size: 10px; letter-spacing: 2px; }
+.level-card-top { position: relative; z-index: 1; }
+.level-card-name b { color: #292521; }
+.level-card-name b small { margin-left: 4px; color: var(--level-color); font-size: 9px; font-weight: 500; }
+.level-card-name span, .level-progress-copy, .level-actions { color: #79736b; }
+.level-price { color: color-mix(in srgb, var(--level-color) 77%, #382923); }
+.level-card-bottom { position: relative; z-index: 1; border-color: #e4ded4; }
+.level-actions .langbtn { background: #fffdf8; }
+.level-actions .langbtn:disabled { color: #aaa49c; background: #f2efe9; }
+.connect { color: #f7f3ea; background: radial-gradient(circle at 50% 34%, #4d3a39 0, #282a2b 34%, #1f2223 78%); }
+.toast { color: #fffaf4; background: #493936; border-color: #8b6759; }
+@media (max-width: 360px) { .nft-art-panel { min-height: 150px; } .nft-art-panel > .constellation-mark { width: 116px; height: 116px; } .level-card { padding: 11px; } }
+
+/* 提现手续费说明（5% 归平台） */
+.withdraw-fee-note { margin: 4px 0 10px; padding: 9px 11px; border-radius: 9px; border: 1px solid var(--line); background: var(--card2); font-size: 12px; color: var(--sub); line-height: 1.7; }
+.withdraw-fee-note b { color: var(--txt); font-weight: 600; }
+.withdraw-fee-note b.mint { color: var(--mint); }
+
+/* 首页操作按钮、收益简化页与充值/提现弹层 */
+.home-actions { display: flex; gap: 10px; margin: 10px 16px; }
+.home-actions .btn { margin: 0; width: auto; flex: 1; }
+.assets-value { font-size: 34px; font-weight: 700; color: var(--txt); margin: 4px 0 10px; letter-spacing: .5px; }
+.assets-value small { font-size: 12px; color: var(--sub); font-weight: 500; margin-left: 5px; }
+.modal-mask { position: fixed; inset: 0; background: rgba(3, 9, 12, .72); z-index: 100; display: flex; align-items: flex-end; justify-content: center; }
+.modal-sheet { width: 100%; max-width: 420px; max-height: 86vh; overflow-y: auto; background: var(--card); border: 1px solid var(--line); border-bottom: none; border-radius: 18px 18px 0 0; padding: 16px 16px 24px; }
+.modal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.modal-head b { font-size: 15px; }
+.modal-close { border: none; background: none; color: var(--sub); font-size: 24px; line-height: 1; cursor: pointer; padding: 0 4px; }
+.modal-sheet input { width: 100%; box-sizing: border-box; margin: 8px 0; padding: 12px; border: 1px solid var(--line); border-radius: 9px; background: var(--card2); color: var(--txt); }
+.modal-sheet .btn { width: 100%; margin: 10px 0 0; }
+.copy-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+.copy-row:last-of-type { border-bottom: none; }
+.copy-val { font-size: 12px; color: var(--txt); word-break: break-all; line-height: 1.5; }
+.copy-btn { flex: 0 0 auto; border: 1px solid var(--line); background: var(--card2); color: var(--mint); border-radius: 8px; padding: 5px 9px; font-size: 11px; cursor: pointer; }
+.modal-note { margin: 10px 0 0; font-size: 11px; color: var(--sub); line-height: 1.7; }
+.toast { z-index: 200; }
+
+/* 星核 SVG 替换旧伪元素装饰 */
+.constellation-mark:has(.crystal-art)::before, .constellation-mark:has(.crystal-art)::after { display: none; }
+
+/* 社区：各等级人脉九宫格 */
+.tier-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.tier-tile { border: 1px solid var(--line); border-radius: 10px; padding: 9px 10px; background: var(--card2); display: flex; flex-direction: column; gap: 6px; }
+.tier-tile span { font-size: 11px; color: var(--sub); font-weight: 600; letter-spacing: .5px; }
+.tier-tile b { font-size: 17px; color: var(--txt); line-height: 1.1; }
+
+/* 社区：各阶层人脉折叠头 */
+.collapse-head { width: 100%; display: flex; align-items: center; justify-content: space-between; background: none; border: 0; padding: 0; color: inherit; cursor: pointer; }
+.collapse-head .lbl { margin-bottom: 0; }
+.collapse-arrow { font-size: 12px; color: var(--sub); }
