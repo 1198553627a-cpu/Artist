@@ -8,7 +8,7 @@
 
 ## 第一步：把代码推到 GitHub
 
-仓库已经建好：`https://github.com/1198553627a-cpu/artist`（私有仓库，别人看不到）
+仓库已经建好并推送成功：`https://github.com/1198553627a-cpu/Artist`（目前是公开仓库，介意可在 Settings 里改为 Private）
 
 在这台电脑上打开「命令提示符」（按 Win+R，输入 `cmd` 回车），复制粘贴这一行回车：
 
@@ -22,8 +22,8 @@ cd /d D:\ARTIST-deploy && git push -u origin main
 
 ## 第二步：建免费数据库（Neon）
 
-1. 浏览器打开 `https://neon.com`，点右上角 **Sign up**，用 GitHub 账号登录（免费，不用绑卡）。
-2. 点 **Create project**，名字随便起；Region 选 **Singapore**（新加坡，离得近）。
+1. 浏览器打开 `https://neon.tech`，点右上角 **Sign up**，用 GitHub 账号登录（免费，不用绑卡）。
+2. 点 **Create project**，名字随便起；Region 选 **Oregon (US West)**（本项目已建好俄勒冈数据库，直接用）。
 3. 建好后页面上会显示一条 **Connection string**（连接串），以 `postgresql://` 开头、以 `?sslmode=require` 结尾。点复制，先粘到记事本里存着 —— 下面要用，叫它「数据库连接串」。
 
 ## 第三步：在 Render 建免费服务器（网站 + 后台一起）
@@ -36,7 +36,7 @@ cd /d D:\ARTIST-deploy && git push -u origin main
 | 项目 | 填什么 |
 |---|---|
 | Name | 随便起个英文名，比如 `artist-site`。这个会变成网址 `https://artist-site.onrender.com` |
-| Region | Singapore |
+| Region | 选 **Oregon (US West)**，和数据库 Neon 在同一个地区；别选新加坡，否则服务器和数据库跨洋变慢 |
 | Branch | `main` |
 | Root Directory | 留空不填 |
 | Runtime | Node |
